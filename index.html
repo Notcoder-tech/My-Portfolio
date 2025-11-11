@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Portfolio - Jatin Sundrani</title>
+</head>
+
+<body>
+  <!-- Particles.js Container -->
+  <div id="particles-js"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav>
+    <div class="left">
+      <a href="/">Jatin Sundrani</a>
+    </div>
+
+    <div class="right">
+      <a href="https://github.com/Notcoder-tech" target="_blank" rel="">
+        <i class="fa-brands fa-github"></i>
+        <span>Github</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/jatin-sundrani-72414824b/" target="_blank" rel="">
+        <i class="fa-brands fa-linkedin"></i>
+        <span>Linkedin</span>
+      </a>
+
+      <a href="/cdn-cgi/l/email-protection#553f34213c3b26203b3127343b3c3a32153238343c397b363a38">
+        <i class="fa-solid fa-envelope"></i>
+        <span>Email</span>
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero-section">
+      <div class="text" data-aos="fade-right" data-aos-duration="1000">
+        <h2>Hi, I'm <span class="typing-text"></span> <span class="icon">&lt;/&gt;</span> </h2>
+        <p>A third-year BBA(CA) student with a strong passion for coding, programming and AI. I love learning new
+          programming languages and have a deep interest in artificial intelligence. As a research enthusiast, I enjoy
+          exploring emerging technologies and continuously sharpening my technical skills to stay ahead in this
+          fast-evolving field.</p>
+
+        <div class="links">
+          <a href="#skills" class="btn-hover">
+            <i class="fa-solid fa-code"></i>
+            <span>Skills</span>
+          </a>
+
+          <a href="#project" class="btn-hover">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Projects</span>
+          </a>
+
+          <a href="#certifications" class="btn-hover">
+            <i class="fa-solid fa-certificate"></i>
+            <span>Certifications</span>
+          </a>  
+        </div>
+      </div>
+
+      <div class="headshot" data-aos="fade-left" data-aos-duration="1000">
+        <img src="images/mypic.webp" alt="Jatin Sundrani">
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <h2 data-aos="fade-up" data-aos-duration="800">Skills</h2>
+      <div class="text" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+        With a passion for coding, I have honed my skills in several programming languages and frameworks. The following
+        icons showcase my proficiency in key languages that cover both front-end design and back-end development,
+        allowing me to build full-stack applications.
+      </div>
+
+      <div class="cells">
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
+          <img src="images/html-logo.webp" alt="HTML">
+          <span>HTML</span>
+        </div>
+
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
+          <img src="images/css-logo.webp" alt="CSS">
+          <span>CSS</span>
+        </div>
+
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
+          <img src="images/javascript-logo.webp" alt="JavaScript">
+          <span>JavaScript</span>
+        </div>
+
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
+          <img src="images/Python-logo-.png" alt="Python">
+          <span>Python</span>
+        </div>
+
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="500">
+          <img src="images/php.png" alt="PHP">
+          <span>php</span>
+        </div>
+
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="600">
+          <img src="images/sql-1.png" alt="SQL">
+          <span>SQL</span>
+        </div>
+
+        <div class="cell" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
+          <img src="images/clogo.png" alt="C++">
+          <span>C++</span>
+        </div>
+
+
+
+      </div>
+    </section>
+
+    <section id="project" class="project-section">
+      <h2 data-aos="fade-up" data-aos-duration="800">Projects</h2>
+      <div class="text" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">Below is a section of my recent
+        projects, I've gained hands-on experience while working on these
+        and learned how to turn ideas into functional, user-friendly applications.</div>
+
+      <div class="scroll-wrapper">
+        <div class="scroll-container">
+          <div class="card">
+            <span class="card-title">EWIL- Personal AI voice assistant</span>
+            <span>
+              It is an AI-powered personal desktop voice assistant
+              It automates everyday tasks like launching apps, sending WhatsApp messages, browsing the web, playing
+              music and interacting through voice or text input
+            </span>
+          </div>
+          <div class="card">
+            <span class="card-title">Mautika- Pearl Jewelry</span>
+            <span>
+              Currently working on developing an e-commerce website for a pearl jewelry business using Python Django
+              framework. Interface is already designed by me and database is being integrated.
+            </span>
+          </div>
+          <div class="card">
+            <span class="card-title">Invisibility Cloak</span>
+            <span>
+              A fun computer vision project that creates a real-time invisibility cloak effect using your webcam.
+              The program captures the background and replaces it with chosen color, making the cloak appear invisible.
+            </span>
+          </div>
+          <div class="card">
+            <span class="card-title">Weather App</span>
+            <span>
+              A Python web app that fetches real-time weather data via API for any city
+              and display through tkinter in a user-friendly interface.
+            </span>
+          </div>
+          <div class="card">
+            <span class="card-title">Netflix Clone</span>
+            <span>
+              A responsive static clone of Netflix's homepage using HTML and CSS...
+            </span>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <section id="certifications" class="certification-section">
+      <h2 data-aos="fade-up" data-aos-duration="800">Certifications & Achievements</h2>
+      <div class="text" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+        Here are some of my professional certifications and achievements that highlight my continuous learning
+        and passion for technology and innovation.
+      </div>
+
+      <div class="scroll-wrapper">
+        <div class="scroll-container">
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
+            <img src="images/cert1.jpg" alt="Building our Chatgpt Workshop">
+            <span class="card-title">Build Your Chatgpt</span>
+            <span>Building you own chatgpt with open source LLMs. 3 Day Workshop by Lets Upgrade </span>
+          </div>
+
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
+            <img src="images/cert2.jpg" alt="Rotaract President's Recognition">
+            <span class="card-title">President's Recognition</span>
+            <span>For Displaying outstanding dedication towards Rotaract Club in 1st Quarter</span>
+          </div>
+
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
+            <img src="images/cert3.jpg" alt="Rotaract Best Assistant Director">
+            <span class="card-title">Best Assistant Director </span>
+            <span>For Displaying outstanding Leadership and commitment in Quarter II , III and IV .</span>
+          </div>
+
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
+            <img src="images/certT.png" alt="Microsoft AI Certificate">
+            <span class="card-title">Microsoft AI Fundamentals</span>
+            <span>Learned AI basics, NLP and computer vision fundamentals.</span>
+          </div>
+
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="500">
+            <img src="images/cert5.jpg" alt="Data Visualization by Forage">
+            <span class="card-title">Data Visualization course</span>
+            <span>Certificate for completing task in Data visualization with Business Empowering Insights.</span>
+          </div>
+
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="600">
+            <img src="images/cert6.jpg" alt="Exceptional Hire at Younity.in">
+            <span class="card-title">Certificate of Exceptional Hire </span>
+            <span>For great performance and being one of the exceptional hire of Younity.in</span>
+          </div>
+
+          <div class="card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="600">
+            <img src="images/cert7.jpg" alt="Excellent Communicator at Younity.in">
+            <span class="card-title">Certificate of Excellent Communicator </span>
+            <span>For showing Excellent Communication and driving revenue as intern at Younity.in</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- Particles.js Library -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+  <!-- AOS Animation Library -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Typed.js for Typing Effect -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
